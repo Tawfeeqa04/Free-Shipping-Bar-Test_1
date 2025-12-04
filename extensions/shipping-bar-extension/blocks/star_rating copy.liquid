@@ -1,0 +1,16 @@
+<div>
+  <h2>{{ block.settings.title }}</h2>
+  <p>{{ block.settings.description }}</p>
+</div>
+
+{% schema %}
+{
+  "name": "Hello World Section",
+  "target": "section",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default":"Hello World" },
+    { "type": "textarea", "id": "description", "label": "Content", "default": "describe here" }
+  ]
+}
+{% endschema %}
+

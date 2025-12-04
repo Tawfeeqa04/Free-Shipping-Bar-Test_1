@@ -1,0 +1,18 @@
+<div id="free-shipping-bar"></div>
+
+<script>
+  window.__SHOP_DOMAIN__ = "{{ shop.domain }}";
+</script>
+
+<script src="{{ 'shipping-bar.js' | asset_url }}" defer></script>
+<script>
+  window.SHOPIFY_APP_URL = "https://example.com"; 
+  // Make sure shopify_app_url is defined in your backend and accessible here
+</script>
+{% schema %}
+{
+  "name": "Free Shipping Bar",
+  "target": "section",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato&family=Roboto&family=Josefin+Sans&family=Lobster&family=Open+Sans&family=Poiret+One&family=Dancing+Script&family=Bangers&family=Playfair+Display&family=Chewy&family=Quicksand&family=Great+Vibes&family=Righteous&family=Crafty+Girls&family=Mystery+Quest&family=Montserrat&family=Oswald&family=Unica+One&family=Mulish&family=Raleway&family=Carter+One&family=Varela+Round&family=Julius+Sans+One&display=swap");
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.fontWeight {
+  font-weight: 700;
+}
+/* Activate Button*/
+.activateBtn {
+  background-color: #008060;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 200px 2fr 100px 1fr;
+  align-items: start;
+  gap: 20px;
+  width: 100%;
+}
+.label {
+  font-weight: 500;
+  padding-top: 8px;
+}
+.fieldWrap {
+  width: 200%;
+}
+
+.fontGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: fit-content;
+}
+
+.fontBtn {
+  padding: 8px 14px;
+  border: 1px solid #000000;
+  background: white;
+  font-size: 18px;
+  cursor: pointer;
+  background-color: #efefef;
+  
+}
+
+.fontBtn:hover {
+  border-color: #000;
+}
+.fontBtn:focus {
+  background-color: #1259d2
+;
+  border :none;
+  font-size: 15px;
+}
+.fontsize {
+  width: 50%;
+}
+.bar {
+  width: 100%;
+  height: 40px;
+  border: 3px solid black;
+  border-radius: 4px;
+  margin-top: 10px;
+  text-align: center;
+}
+.updateBtn {
+  color: black;
+  padding: 8px 20px;
+  border-radius: 6px;
+  margin-top: 25px;
+}
+
+.styleBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+.colorInput {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  width: 62px;
+  height: 32px;
+  border-radius: 6px;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+}
+.colorInput::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.colorInput::-webkit-color-swatch {
+  border: none;
+  border-radius: 6px;
+}
